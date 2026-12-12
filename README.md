@@ -1,6 +1,6 @@
 # Kutay Yılmaz
 
-I build web products and automation tools. I'm strengthening my computer science foundations through C and algorithm projects at 42 İstanbul.
+I build web products and automation tools. I completed the 42 İstanbul Piscine, where I worked on C and algorithm projects.
 
 ## Selected work
 
