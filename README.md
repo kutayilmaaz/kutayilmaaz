@@ -1,6 +1,6 @@
 # Kutay Yılmaz
 
-I build web products and automation tools. I completed the 42 İstanbul Piscine, where I worked on C and algorithm projects.
+I build web products and automation tools.
 
 ## Selected work
 
